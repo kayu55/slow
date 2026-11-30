@@ -1,4 +1,16 @@
 # slow
+````
+wget -q https://github.com/kayu55/slow/raw/main/slowdns-linux-amd64.tar.gz -O slowdns.tar.gz
+ls -lh
+````
+
+````
+tar -xvf slowdns.tar.gz
+ls -lh
+chmod +x slowdns* dnss* 2>/dev/null; chmod +x *
+ls -lh
+````
+
 ```
 mkdir -p /root/slowdns
 ````
