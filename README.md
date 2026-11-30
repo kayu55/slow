@@ -34,6 +34,15 @@ sudo bash /root/install.sh install
 journalctl -u slowdns -f
 ````
 ````
+cat /root/slowdns/server.pub; echo "---"; cat /root/slowdns/slowdns.env
+````
+````
+cat /root/server.pub; echo "---"; cat /root/slowdns.env
+````
+````
+systemctl status slowdns
+````
+````
 curl -4 -s ifconfig.me; echo; cat /root/ip
 ````
 ### jos
