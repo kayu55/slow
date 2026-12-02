@@ -29,7 +29,7 @@ chmod +x /root/install.sh /root/slowdns; sudo bash /root/install.sh install
 ````
 sudo bash /root/install.sh install
 ````
-
+### Dalam
 ````
 systemctl stop slowdns; killall slowdns; killall -9 slowdns; systemctl stop systemd-resolved; systemctl disable systemd-resolved; sed -i 's/#*DNSStubListener=.*/DNSStubListener=no/' /etc/systemd/resolved.conf; echo "nameserver 1.1.1.1" > /etc/resolv.conf; ss -tulpn | grep 53; printf "1\n\n\nns.jos.aryablitar-sgdo.com\n\n" | bash /root/install.sh
 ````
