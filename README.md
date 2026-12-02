@@ -37,6 +37,10 @@ systemctl stop slowdns; killall slowdns; killall -9 slowdns; systemctl stop syst
 ````
 journalctl -u slowdns -f
 ````
+## cek key
+````
+cat /root/server.pub; echo "---"; cat /root/slowdns.env
+````
 ````
 cat /root/slowdns/server.pub; echo "---"; cat /root/slowdns/slowdns.env
 ````
