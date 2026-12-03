@@ -95,6 +95,10 @@ systemctl stop slowdns; killall slowdns; killall -9 slowdns; systemctl stop syst
 ````
 sudo nmap -sU -p53 103.41.204.190
 ````
-
+### restart slowdns
+````
+systemctl restart slowdns
+systemctl restart badvpn
+````
 
 
